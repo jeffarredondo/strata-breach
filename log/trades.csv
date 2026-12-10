@@ -1,1 +1,1 @@
-Pot,Symbol,TF,LineType,EntryTime,EntryPx,StopPx,Fresh921,ExitTime,ExitPx,ExitReason,RetPct,Label,Notes
+trade_id,parent,pot,symbol,status,entry_date,entry_px,exit_date,exit_px,dollars,shares,exit_reason,atr_entry,atr_model,stop_px,risk_pct,model_entry_open,entry_slip_bps,exit_vs_stop_pct,ret_pct,pnl_usd,pnl_pct_pot,days_held,signal,touches,pokes,label,timeframe,notes
